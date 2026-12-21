@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "torch3d_redstone_torch",
+    "metalness_emissive_roughness": "torch3d_redstone_torch_mer",
+    "normal": "torch3d_redstone_torch_normal"
+  }
+}

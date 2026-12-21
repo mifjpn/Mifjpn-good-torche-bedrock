@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn 3D Torches & Beeswax Candles PBR (Bedrock)",
+    "description": "Flickering 3D Handheld Torches (Standard, Soul, Redstone, Copper) & 17 Beeswax Candles + 128x Emissive PBR for Bedrock 26.0+",
+    "uuid": "59c2b929-e9cf-55c3-9f4e-7a03777ecdb6",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "42835cbf-7068-5968-9076-299e1f73d801",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.mifjpn.good_torch",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          0.45,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root_item",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "binding": "q.item_slot_to_bone_name(c.item_slot)"
+        },
+        {
+          "name": "torch_handle",
+          "parent": "root_item",
+          "pivot": [
+            0.0,
+            5.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.0,
+                0.0,
+                -1.0
+              ],
+              "size": [
+                2.0,
+                8.8,
+                2.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -1.25,
+                7.2,
+                -1.25
+              ],
+              "size": [
+                2.5,
+                1.3,
+                2.5
+              ],
+              "uv": [
+                32,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -1.2,
+                2.2,
+                -1.2
+              ],
+              "size": [
+                2.4,
+                0.8,
+                2.4
+              ],
+              "uv": [
+                32,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -1.35,
+                8.5,
+                -1.35
+              ],
+              "size": [
+                2.7,
+                2.3,
+                2.7
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "name": "flame_plume",
+          "parent": "torch_handle",
+          "pivot": [
+            0.0,
+            10.8,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.95,
+                10.6,
+                -0.95
+              ],
+              "size": [
+                1.9,
+                2.4,
+                1.9
+              ],
+              "uv": [
+                32,
+                32
+              ]
+            },
+            {
+              "origin": [
+                -0.55,
+                12.7,
+                -0.55
+              ],
+              "size": [
+                1.1,
+                1.7,
+                1.1
+              ],
+              "uv": [
+                32,
+                32
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

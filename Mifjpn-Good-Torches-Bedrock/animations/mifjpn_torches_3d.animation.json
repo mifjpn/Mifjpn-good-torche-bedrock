@@ -1,0 +1,108 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.mifjpn.torch.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            2.0,
+            -2.5,
+            -1.7
+          ],
+          "rotation": [
+            14.0,
+            -22.0,
+            -6.0
+          ],
+          "scale": 0.78
+        },
+        "flame_plume": {
+          "rotation": [
+            "math.sin(q.life_time * 540.0) * 6.5",
+            "q.life_time * 120.0",
+            "math.cos(q.life_time * 470.0) * 6.5"
+          ],
+          "scale": [
+            "1.0 + math.sin(q.life_time * 680.0) * 0.09",
+            "1.0 + math.cos(q.life_time * 790.0) * 0.14",
+            "1.0 + math.sin(q.life_time * 680.0) * 0.09"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.torch.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            1.2,
+            -1.2
+          ],
+          "rotation": [
+            64.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.74
+        },
+        "flame_plume": {
+          "scale": [
+            "1.0 + math.sin(q.life_time * 680.0) * 0.09",
+            "1.0 + math.cos(q.life_time * 790.0) * 0.14",
+            "1.0 + math.sin(q.life_time * 680.0) * 0.09"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.candle.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            1.9,
+            -2.4,
+            -1.6
+          ],
+          "rotation": [
+            10.0,
+            -24.0,
+            -4.0
+          ],
+          "scale": 0.84
+        },
+        "flame_plume": {
+          "rotation": [
+            "math.sin(q.life_time * 610.0) * 7.5",
+            "0.0",
+            "math.cos(q.life_time * 530.0) * 7.5"
+          ],
+          "scale": [
+            "1.0 + math.sin(q.life_time * 720.0) * 0.10",
+            "1.0 + math.cos(q.life_time * 840.0) * 0.15",
+            "1.0 + math.sin(q.life_time * 720.0) * 0.10"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.candle.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            1.4,
+            -1.3
+          ],
+          "rotation": [
+            68.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.76
+        }
+      }
+    }
+  }
+}
