@@ -8,8 +8,6 @@
 
 Procedural **Flickering 3D Handheld Torches (Standard, Soul, Redstone, Copper), 17 Molded Beeswax 3D Candles & 128x128 Emissive Block/Item PBR (`Mifjpn-Good-Torches-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者アセットを使用せず、**松明4種（通常・魂・レッドストーン・銅の松明）と全17色の蜜蝋ろうそく（計21アイテム）の統合版ネイティブ 3D Attachable（先端炎コアの微細ゆらぎアニメーション付き）**、および設置ブロック・インベントリ用の 128x128 炭化木柄・鍛鉄／銅金具・高輝度残り火・蜜蝋 PBR 一式を `NumPy` + `Pillow` から自動合成するパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
